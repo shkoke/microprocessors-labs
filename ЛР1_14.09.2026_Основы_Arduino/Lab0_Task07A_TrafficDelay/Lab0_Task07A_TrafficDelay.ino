@@ -1,6 +1,3 @@
-// Лабораторная работа №0 (Задание 7А)
-// Светофор на 3 светодиодах на задержках delay()
-
 #define PIN_RED    13
 #define PIN_YELLOW 12
 #define PIN_GREEN  11

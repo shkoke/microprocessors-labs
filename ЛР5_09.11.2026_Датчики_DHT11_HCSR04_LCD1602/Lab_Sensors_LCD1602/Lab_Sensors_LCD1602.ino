@@ -1,10 +1,3 @@
-// Лабораторная работа: Работа с DHT11 + HC-SR04 + LCD 1602 (I2C)
-//
-// Подключение:
-//   DHT11:   OUT -> D2, VCC -> 5V, GND -> GND
-//   HC-SR04: TRIG -> D12, ECHO -> D11, VCC -> 5V, GND -> GND
-//   LCD1602: SDA -> A4, SCL -> A5, VCC -> 5V, GND -> GND
-
 #include <Wire.h>
 #include <LiquidCrystal_I2C.h>
 #include <DHT.h>

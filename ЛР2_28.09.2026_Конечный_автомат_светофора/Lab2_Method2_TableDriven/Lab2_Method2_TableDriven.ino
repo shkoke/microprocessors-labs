@@ -1,6 +1,3 @@
-// Лабораторная работа №2 — Метод 2: Табличный КДА (table-driven FSM)
-// Двумерная таблица обработчиков fsmTable[NUM_STATES][NUM_EVENTS] + кольцевая очередь событий.
-
 #define PIN_RED       13
 #define PIN_YELLOW    12
 #define PIN_GREEN     11

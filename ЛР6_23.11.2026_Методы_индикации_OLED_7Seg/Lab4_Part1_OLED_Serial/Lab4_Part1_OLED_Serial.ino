@@ -1,10 +1,3 @@
-// Лабораторная работа №4 (Часть 1) — OLED 128x64 (SSD1306 I2C) + ввод строки из Serial
-// Подключение:
-//   VCC -> 5V (или 3.3V, смотри на плате дисплея)
-//   GND -> GND
-//   SDA -> A4
-//   SCL -> A5
-
 #include <GyverOLED.h>
 
 GyverOLED<SSD1306_128x64, OLED_NO_BUFFER> oled;
